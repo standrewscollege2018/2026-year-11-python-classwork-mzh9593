@@ -1,3 +1,4 @@
+#This program translates text into morse code (doesn't work for numbers)
 Word = input("Insert word you want to translate: ")
 Word = Word.lower()
 alphabet = ["a", "b", "c", "d", 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']
